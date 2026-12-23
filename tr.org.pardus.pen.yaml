@@ -23,8 +23,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/pardus/pardus-pen.git
-        tag: debian/4.3.0
-        commit: 01e27a87c553f22dc05b8a27c4f49ae61b10d799
+        tag: debian/4.4.0
+        commit: 1605c9b59b3bd7f1f43654a301ec4d3124775f32
         x-checker-data:
           type: git
           tag-pattern: ^debian\/([\d.]+)$
